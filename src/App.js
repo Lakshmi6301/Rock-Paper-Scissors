@@ -1,3 +1,4 @@
+import RockyPaperScissor from './components/RockyPaperScissor'
 import './App.css'
 
 const choicesList = [
@@ -18,6 +19,6 @@ const choicesList = [
   },
 ]
 
-const App = () => <div>Hello World</div>
+const App = () => <RockyPaperScissor choicesList={choicesList} />
 
 export default App
